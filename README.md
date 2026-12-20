@@ -14,9 +14,10 @@ _**A05 - Malicious Injection | CWE-79 Improper Neutralization of Input During We
           </div>` 
 ****
 
-<img width="1725" height="697" alt="Image" src="https://github.com/user-attachments/assets/32dbce27-56e9-4bfe-8fc3-c8bce3715e30" />
+<img width="1725" height="697" alt="Untitled Design" src="https://github.com/user-attachments/assets/a7d26bf3-a150-43d5-b720-ffc933a97ec2" />
 
 _**CWE-79 Improper Neutralization of Input During Web Page Generation**_
+
 
 <img width="1169" height="473" alt="Image" src="https://github.com/user-attachments/assets/4c9eafd2-0ddd-4940-99af-79df0610f0e3" />
 
