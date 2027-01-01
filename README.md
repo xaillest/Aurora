@@ -20,6 +20,6 @@ _**CWE-79 Improper Neutralization of Input During Web Page Generation**_
 
 <img width="1169" height="473" alt="Image" src="https://github.com/user-attachments/assets/4c9eafd2-0ddd-4940-99af-79df0610f0e3" />
 
-_**CWE-80 Improper Neutralization of Input During Web Page Generation**_
+_**CWE-80 Improper Neutralization of Script-Related HTML Tags in a Web Page**_
 
 **July 3rd 2026 - Bug Found** | **July 4th 2026 - Bug Fixed**
